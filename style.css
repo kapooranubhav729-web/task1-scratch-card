@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    background-color: #121621;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.main-container {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+.bike-icon { 
+    width: 100px; 
+    margin-bottom: 10px; 
+}
+
+.card-container {
+    position: relative;
+    width: 300px;
+    height: 350px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#reward-info {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#promo-code { 
+    font-size: 2.5rem; 
+    margin: 0; 
+}
+
+#promo-desc { 
+    color: #666; 
+    font-size: 1.1rem; 
+}
+
+#scratch-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    cursor: crosshair;
+    touch-action: none;
+}

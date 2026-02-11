@@ -1,0 +1,6 @@
+[
+  { "code": "BIKE20", "description": "20% off your next Trek rental!" },
+  { "code": "FREEGLOVE", "description": "Get a free pair of cycling gloves with any purchase." },
+  { "code": "RIDE50", "description": "Half price on your first Specialized mountain bike trial." },
+  { "code": "TREK10", "description": "10$ credit for any Trek service center." }
+]
